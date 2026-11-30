@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there.
 
-<!--
-**Jhon-Gelvez/Jhon-Gelvez** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudio ing en sistemas\
+Tecnico en programacion del SENA\
 
-Here are some ideas to get you started:
+## Tecnologias
+- Git & github
+- HTML & CSS
+- Node.js
+- SQL
+- Docker
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Lenguajes
+- Javascript
+- Python
+
+## Frameworks
+- Express
+- Fastapi
+- React
+- Taildwind
+
+## Github status
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=Jhon-Gelvez&theme=sakura-x&hide_border=true&short_numbers=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+
+
+
+
