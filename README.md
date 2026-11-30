@@ -1,6 +1,6 @@
 # Hi there.
 
-Estudio ing en sistemas
+Estudio ing en sistemas \
 Tecnico en programacion del SENA
 
 ## Tecnologias
