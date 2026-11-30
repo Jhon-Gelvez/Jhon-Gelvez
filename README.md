@@ -1,7 +1,7 @@
 # Hi there.
 
-Estudio ing en sistemas\
-Tecnico en programacion del SENA\
+Estudio ing en sistemas
+Tecnico en programacion del SENA
 
 ## Tecnologias
 - Git & github
